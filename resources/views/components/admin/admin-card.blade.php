@@ -1,0 +1,1 @@
+<h1 class="text-info">This is the admin component's content</h1>
