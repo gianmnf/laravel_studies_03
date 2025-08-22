@@ -8,4 +8,3 @@ Route::view('/', function(){
 
 
 Route::view('/home', 'home');
-Route::view('/other', 'other');
