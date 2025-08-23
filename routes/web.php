@@ -7,4 +7,4 @@ Route::view('/', function(){
 });
 
 
-Route::view('/home', 'home');
+Route::view('/home', 'home', ['myName' => 'John Doe']);
