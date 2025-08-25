@@ -1,17 +1,20 @@
 <?php
 
-namespace App\View\Components\admin;
+namespace App\View\Components;
 
 use Closure;
 use Illuminate\Contracts\View\View;
 use Illuminate\View\Component;
 
-class AdminCard extends Component
+class CardPerson extends Component
 {
     /**
      * Create a new component instance.
      */
-    public function __construct(public string $name, public string $test)
+    public function __construct(
+        public string $personName,
+        public array $personLanguages
+    )
     {
         //
     }
@@ -21,6 +24,6 @@ class AdminCard extends Component
      */
     public function render(): View|Closure|string
     {
-        return view('components.admin.admin-card');
+        return view('components.card-person');
     }
 }
