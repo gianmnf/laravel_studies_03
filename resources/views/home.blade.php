@@ -4,7 +4,7 @@
 <div class="text-center">
     @foreach ($person_languages as $person => $languages)
         {{-- component --}}
-        <x-card-person :person-name="$person" :person-languages="$languages" />
+        <x-card-person :$person :$languages />
     @endforeach
 </div>
 
