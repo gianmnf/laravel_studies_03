@@ -16,10 +16,9 @@ class MainController extends Controller
                 'English'
             ],
             'Mario' => [
-                'Portuguese',
-                'Spanish'
+                'Portuguese'
             ],
-            'Caroline' => [
+            'John' => [
                 'Portuguese',
                 'English',
                 'French'

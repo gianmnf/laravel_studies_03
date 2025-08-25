@@ -26,4 +26,17 @@ class CardPerson extends Component
     {
         return view('components.card-person');
     }
+
+    public function shouldRender(): bool
+    {
+        // only render the component if the person speaks more than one language
+
+        return count($this->languages) > 1;
+    }
+
+    public function colorName(): bool
+    {
+        // if the person is john, change the text color
+        return $this->person === 'John';
+    }
 }
