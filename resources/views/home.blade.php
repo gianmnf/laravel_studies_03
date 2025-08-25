@@ -8,13 +8,24 @@
 </div> --}}
 
 {{-- slots and components --}}
-<div>
+{{-- <div>
     <h4 class="text-info">How does the slot work?</h4>
     <x-other-card>
         <h1 class="text-danger">This is the slot!</h1>
-        <h1 class="text-danger">This is the slot!</h1>
-        <h1 class="text-danger">This is the slot!</h1>
     </x-other-card>
-</div>
+</div> --}}
+
+{{-- Multislots --}}
+<x-multi-slot>
+    <x-slot:title>This is the title</x-slot>
+    <x-slot:content>This is the content</x-slot>
+    <x-slot:footer>
+        <ul>
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+        </ul>
+    </x-slot>
+</x-multi-slot>
 
 @endsection
